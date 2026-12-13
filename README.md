@@ -197,7 +197,7 @@ I use LeetCode to strengthen my understanding of Data Structures and Algorithms 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikramarumugamoff&bg_color=0d1117&color=00D9C0&line=00A6A6&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vikramarumugamoff&theme=github_dark" width="100%" alt="GitHub Contribution Summary"/>
 
 </div>
 
