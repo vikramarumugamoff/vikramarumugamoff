@@ -1,8 +1,6 @@
  <div align="center">
 
-<img src="./coder-glasses.gif" width="85%" alt="Arumugam - Animated Developer Portrait" />
-
-<br/>
+<img src="./coder-glasses.gif" width="380" alt="Arumugam - Animated Developer Portrait" />
 
 # ARUMUGAM S
 
