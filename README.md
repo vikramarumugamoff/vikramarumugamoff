@@ -1,14 +1,14 @@
  <div align="center">
 
-<img src="./assets/coder-glasses.gif" width="85%" alt="Arumugam - Animated Developer Portrait" />
+<img src="./coder-glasses.gif" width="85%" alt="Arumugam - Animated Developer Portrait" />
 
-<h2>👨‍💻 ARUMUGAM S</h2>
+<br/>
 
-<p><b>Software Developer | ServiceNow Developer</b></p>
+# ARUMUGAM S
 
-<p>
-<code>Code</code> ⚡ <code>Build</code> 🚀 <code>Innovate</code>
-</p>
+### Software Developer | ServiceNow Developer
+
+`Code` ⚡ `Build` 🚀 `Innovate`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00D9C0&center=true&vCenter=true&width=650&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Building+Solutions+Through+Code+%F0%9F%9A%80;Always+Learning.+Always+Building." />
 
@@ -25,33 +25,26 @@
 <table>
 <tr>
 <td align="center" width="33%">
-
-### 💻
-**Development**
-
+<h3>💻</h3>
+<b>Development</b><br/>
 Java · JavaScript
-
 </td>
 <td align="center" width="33%">
-
-### ⚙️
-**Platform**
-
+<h3>⚙️</h3>
+<b>Platform</b><br/>
 ServiceNow
-
 </td>
 <td align="center" width="33%">
-
-### 🚀
-**Mindset**
-
+<h3>🚀</h3>
+<b>Mindset</b><br/>
 Learn · Build · Grow
-
 </td>
 </tr>
 </table>
 
 </div>
+
+---
 
 ## 👋 About Me
 
