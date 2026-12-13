@@ -1,18 +1,57 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:123B50,100:00A6A6&height=200&section=header&text=ARUMUGAM%20S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20ServiceNow%20Developer&descAlignY=60&descSize=18" width="100%" />
+<img src="./assets/coder-glasses.gif" width="85%" alt="Arumugam - Animated Developer Portrait" />
+
+<h2>👨‍💻 ARUMUGAM S</h2>
+
+<p><b>Software Developer | ServiceNow Developer</b></p>
+
+<p>
+<code>Code</code> ⚡ <code>Build</code> 🚀 <code>Innovate</code>
+</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00D9C0&center=true&vCenter=true&width=650&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Building+Solutions+Through+Code+%F0%9F%9A%80;Always+Learning.+Always+Building." />
 
 <br/>
 
-<a href="https://github.com/vikramarumugamoff">
 <img src="https://komarev.com/ghpvc/?username=vikramarumugamoff&label=PROFILE+VISITORS&color=00A6A6&style=for-the-badge" />
-</a>
 
 </div>
 
 ---
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 💻
+**Development**
+
+Java · JavaScript
+
+</td>
+<td align="center" width="33%">
+
+### ⚙️
+**Platform**
+
+ServiceNow
+
+</td>
+<td align="center" width="33%">
+
+### 🚀
+**Mindset**
+
+Learn · Build · Grow
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ## 👋 About Me
 
