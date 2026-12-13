@@ -5,7 +5,7 @@
 </td>
 <td width="52%" align="center" valign="middle">
 
-# ARUMUGAM S
+# VIKRAM ARUMUGAM S
 
 ### Software Developer | ServiceNow Developer
 
