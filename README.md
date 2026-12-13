@@ -1,176 +1,184 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B50,100:00A6A6&height=190&section=header&text=ARUMUGAM%20S&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20ServiceNow%20Developer&descAlignY=60&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:123B50,100:00A6A6&height=200&section=header&text=ARUMUGAM%20S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20ServiceNow%20Developer&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00D9C0&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Arumugam+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Java+%7C+JavaScript+%7C+Full+Stack;Turning+Ideas+Into+Applications+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00D9C0&center=true&vCenter=true&width=650&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Building+Solutions+Through+Code+%F0%9F%9A%80;Always+Learning.+Always+Building." />
+
+<br/>
+
+<a href="https://github.com/vikramarumugamoff">
+<img src="https://komarev.com/ghpvc/?username=vikramarumugamoff&label=PROFILE+VISITORS&color=00A6A6&style=for-the-badge" />
+</a>
 
 </div>
 
-👋 Hi there! It's me, Arumugam
+---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 👋 About Me
 
-Final-year Information Science & Engineering Student
+### Turning ideas into applications, one line of code at a time.
 
-🔭 Software Developer | ServiceNow Developer
+Hey! I'm **Arumugam**, a final-year Information Science and Engineering student with a passion for building software, solving problems and exploring new technologies.
 
-🎓 Pursuing Information Science and Engineering.
+I'm interested in both traditional software development and enterprise application development, with a particular focus on **Java, Full Stack Development and ServiceNow**.
 
-⚙️ ServiceNow CSA and CAD certified.
+- 💻 Software Developer | ServiceNow Developer.
+- 🎓 Final-year Information Science and Engineering student.
+- 🏅 ServiceNow Certified System Administrator (CSA) and Application Developer (CAD).
+- ☕ Java is my primary programming language.
+- ⚙️ Exploring ServiceNow scripting, automation and application development.
+- 🌐 Building full-stack applications with React and Node.js.
+- 🧠 Improving my problem-solving skills through DSA and LeetCode.
+- 🏀 Basketball enthusiast who believes in teamwork and consistency.
 
-🌱 Currently strengthening Java, JavaScript and DSA.
+**My approach:** Learn the fundamentals, build practical solutions, understand how things work and keep improving.
 
-💻 Interested in Full Stack and Backend Development.
+### 📬 Find me around the web
 
-🚀 Building real-world software applications.
+<p>
+<a href="https://www.linkedin.com/in/arumugam1342006/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/vikramarumugam/"><img src="https://img.shields.io/badge/LeetCode-My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="mailto:vikram1342006@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-🧠 Practicing problem-solving on LeetCode.
+---
 
-🏀 Basketball enthusiast.
+## 💻 My Tech Stack
 
-💬 Ask me about Java, ServiceNow and web development.
+### Programming Languages
 
-📫 How to reach me
-
-<a href="https://www.linkedin.com/in/arumugam1342006/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-<a href="mailto:vikram1342006@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<a href="https://leetcode.com/u/vikramarumugam/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-
-</td>
-<td width="42%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Animated developer coding" />
-
-</td>
-</tr>
-</table>
-
-💻 I Code In
-
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=java,js,c,python&theme=dark" />
 </p>
 
-🌐 Web Development
+### Frontend Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,nodejs,express&theme=dark" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" />
 </p>
 
-☁️ ServiceNow Development
+### Backend Development
 
-<p align="left">
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+</p>
+
+### ServiceNow Development
+
+<p>
 <img src="https://img.shields.io/badge/ServiceNow-Developer-00A86B?style=for-the-badge&logo=servicenow&logoColor=white" />
 <img src="https://img.shields.io/badge/CSA-Certified-007F86?style=for-the-badge" />
 <img src="https://img.shields.io/badge/CAD-Certified-007F86?style=for-the-badge" />
 </p>
 
-Technologies I work with:
+`Client Scripts` `Business Rules` `Script Includes` `GlideRecord` `GlideAjax` `Flow Designer` `ITSM` `ACLs`
 
-Client Scripts Business Rules Script Includes GlideRecord GlideAjax Flow Designer ITSM ACLs
+---
 
-🗄️ Database Technologies
+## 🚀 Projects I've Built
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" />
+I enjoy building applications that solve practical problems. Here are some of the projects I've worked on.
+
+### 01. 💰 Fee Due Alert System
+
+**Making student fee management smarter with automated reminders.**
+
+A full-stack web application designed to simplify fee management for educational institutions and reduce manual follow-ups.
+
+**✨ Key Features**
+
+- 🔐 Role-based authentication for Admin, Fee Manager and Student.
+- 💳 Fee structure management and payment tracking.
+- 📧 Automated email reminders for upcoming and overdue payments.
+- 🧾 PDF payment receipt generation.
+- 📊 Administrative dashboard and payment history.
+- ⏰ Scheduled notification system.
+
+**🛠️ Tech Stack**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres&theme=dark" />
 </p>
 
-🛠️ IDE and Tools I Use
+`React.js` `Node.js` `Express.js` `PostgreSQL` `Supabase` `JWT` `Nodemailer` `PDFKit`
 
-<p align="left"> <img src="https://skillicons.dev/icons?i=vscode,git,github,postman&theme=dark" /> </p>
+---
 
-🚀 My Featured Projects
+### 02. 💸 Family Expense Tracker – ServiceNow
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Automating family budgets and keeping expenses under control.**
 
-💰 Fee Due Alert System
+A ServiceNow scoped application designed to manage monthly budgets and daily expenses with automated calculations and notifications.
 
-A full-stack application for student fee management and automated payment reminders.
+**✨ Key Features**
 
-Features
+- 📅 Monthly budget creation and management.
+- 💵 Daily expense tracking.
+- 🔗 Reference-based relationships between budget and expense tables.
+- 🧮 Automated budget calculations and balance validation.
+- ⚡ Client Scripts and GlideAjax for client-side interactions.
+- 🔧 Script Includes and Business Rules for server-side logic.
+- 📩 Flow Designer notifications when budgets are exceeded.
 
-Role-based authentication
+**🛠️ Tech Stack**
 
-Fee and payment tracking
+`ServiceNow` `JavaScript` `GlideRecord` `GlideAjax` `Client Scripts` `Business Rules` `Script Includes` `Flow Designer`
 
-Automated email notifications
+---
 
-PDF receipt generation
+## 🧠 Coding & Problem Solving
 
-Admin dashboard
+**Strong fundamentals. Consistent practice. Better solutions.**
 
-Built with
-
-React Node.js Express PostgreSQL Supabase JWT
-
-</td>
-<td width="50%" valign="top">
-
-💸 Family Expense Tracker
-
-A ServiceNow scoped application for managing family budgets and daily expenses.
-
-Features
-
-Monthly budget management
-
-Daily expense tracking
-
-Automated calculations
-
-GlideAjax validation
-
-Business Rules
-
-Flow Designer notifications
-
-Built with
-
-ServiceNow JavaScript GlideRecord GlideAjax
-
-</td>
-</tr>
-</table>
-
-🧠 Problem Solving
+I use LeetCode to strengthen my understanding of Data Structures and Algorithms and improve my approach to problem-solving.
 
 <div align="center">
 
 <a href="https://leetcode.com/u/vikramarumugam/">
-<img src="https://img.shields.io/badge/LeetCode-Solve%20With%20Me-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LEETCODE-Explore_My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
 <br/><br/>
 
-<img src="https://leetcard.jacoblin.cool/vikramarumugam?theme=dark&font=Baloo&ext=heatmap" width="65%" alt="LeetCode profile statistics" />
+<img src="https://leetcard.jacoblin.cool/vikramarumugam?theme=dark&font=Baloo&ext=heatmap" width="65%" alt="LeetCode Statistics" />
 
 <br/>
 
-Problem Solving | Data Structures & Algorithms | Java
+**Currently practising DSA using Java ☕**
 
 </div>
 
-📊 GitHub Statistics
+---
+
+## 📊 My GitHub Activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=vikramarumugamoff&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vikramarumugamoff&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikramarumugamoff&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikramarumugamoff&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=vikramarumugamoff&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=vikramarumugamoff&theme=tokyonight&hide_border=true" />
 
 </div>
 
-📈 Contribution Activity
+---
+
+## 📈 My Contribution Graph
 
 <div align="center">
 
@@ -178,31 +186,36 @@ Problem Solving | Data Structures & Algorithms | Java
 
 </div>
 
-🎯 Current Focus
+---
 
-☕ Improving Java programming and problem-solving.
+## 🎯 What I'm Focusing On
 
-🧩 Practicing DSA and LeetCode challenges.
+- ☕ Strengthening Java and Object-Oriented Programming.
+- 🧩 Solving DSA problems and improving logical thinking.
+- ⚙️ Building practical ServiceNow applications.
+- 🌐 Improving full-stack and backend development.
+- 🚀 Learning software engineering practices through real-world projects.
 
-⚙️ Developing ServiceNow applications.
+---
 
-🌐 Improving full-stack development skills.
+## 🤝 Let's Build Something Together!
 
-🚀 Building practical projects and learning new technologies.
+I'm always interested in learning from other developers, exploring new technologies and collaborating on meaningful projects.
 
-🤝 Let's Connect
+**Have an interesting idea? Let's connect!**
 
 <div align="center">
 
-<a href="https://github.com/vikramarumugamoff"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/arumugam1342006/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/vikramarumugam/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<a href="mailto:vikram1342006@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/vikramarumugamoff"><img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/arumugam1342006/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vikram1342006@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
-✨ Learning Every Day. Building Every Day.
+### ⭐ Thanks for stopping by!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B50,100:00A6A6&height=120&section=footer" width="100%" />
+**Code. Create. Learn. Repeat.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:123B50,100:00A6A6&height=130&section=footer" width="100%" />
 
 </div>
