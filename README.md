@@ -1,9 +1,4 @@
- <table>
-<tr>
-<td width="38%" align="center" valign="middle">
-<img src="./coder-glasses.gif" width="280" alt="Arumugam - Animated Coder Portrait"/>
-</td>
-<td width="62%" align="center" valign="middle">
+<table width="100%"> \<tr> \<td width="42%" align="center" valign="middle"> \<img src="./coder-glasses.gif" width="95%" alt="Arumugam - Animated Coder Portrait"/> \</td> \<td width="58%" align="center" valign="middle">
 
 # ARUMUGAM S
 
@@ -11,15 +6,19 @@
 
 `Code` ⚡ `Build` 🚀 `Innovate`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=900&color=00D9C0&center=true&vCenter=true&width=450&lines=Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Building+Solutions+Through+Code;Always+Learning.+Always+Building." />
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=900&color=00D9C0&center=true&vCenter=true&width=450&lines=Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Building+Solutions+Through+Code;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=2500\&pause=900\&color=00D9C0\&center=true\&vCenter=true\&width=450\&lines=Software+Developer+%F0%9F%92%BB;ServiceNow+Developer+%E2%9A%99%EF%B8%8F;Building+Solutions+Through+Code;Always+Learning.+Always+Building)." />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=vikramarumugamoff&label=PROFILE+VISITORS&color=00A6A6&style=for-the-badge" />
+<img src="[https://komarev.com/ghpvc/?username=vikramarumugamoff&label=PROFILE+VISITORS&color=00A6A6&style=for-the-badge](https://komarev.com/ghpvc/?username=vikramarumugamoff\&label=PROFILE+VISITORS\&color=00A6A6\&style=for-the-badge)" />
 
 </td>
 </tr>
 </table>
+
+---
+
+
 
 ---
 
